@@ -18,14 +18,10 @@ class Library:
     def get_available_copies(self):
         return self.__available_copies
 
-
 book = Library("Harry Potter", "J K Rowling", 2)
-
 book.borrow_book()
 book.borrow_book()
 book.borrow_book()     
 book.return_book()
-
-book.__available_copies = 100
-
+book.__available_copies=100
 print("Available copies:", book.get_available_copies())
