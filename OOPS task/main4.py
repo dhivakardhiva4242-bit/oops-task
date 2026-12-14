@@ -1,3 +1,26 @@
+#Question 4: Vehicle Rental System
+
+#Concepts: Multilevel Inheritance + Method Overriding + Encapsulation
+
+#Create a parent class Vehicle with:
+#. Private attribute __ vehicle_number
+#. Attribute rent_per_day
+#. Method display_details()
+
+#Create a child class Car with:
+#. Attribute number_of_seats
+#. Override display_details().
+
+#Create another child class ElectricCar that inherits from Car with:
+#. Attribute battery_capacity
+#· Override display_details().
+
+#Requirements:
+#1. Use constructors in all classes.
+#2. Access the private vehicle number through a getter method.
+#3. Calculate rental cost using the number of rental days.
+#4. Display complete details of an ElectricCar object.
+
 class Vehicle:
     def __init__(self, vehicle_number, rent_per_day):
         self.__vehicle_number = vehicle_number
