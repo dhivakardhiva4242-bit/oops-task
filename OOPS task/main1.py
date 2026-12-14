@@ -14,7 +14,6 @@
 #5. Create a getter method to display available copies.
 #6. Prevent direct modification of available copies.
 
-.
 class Library:
     def __init__(self, book_name, author, available_copies):
         self.__book_name = book_name
