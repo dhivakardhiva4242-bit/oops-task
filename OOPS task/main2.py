@@ -1,3 +1,32 @@
+#Question 2: Employee Salary Management
+
+#Concepts: Inheritance + Method Overriding + Polymorphism
+
+#Create a parent class Employee with:
+
+#. Employee name
+#. Basic salary
+#. Method calculate_salary()
+
+#Create three child classes:
+
+#1. Developer
+#Override calculate_salary().
+#Add 20% bonus to basic salary.
+#2. Manager
+#Override calculate_salary().
+#Add 30% bonus to basic salary.
+
+#3. Intern
+#Override calculate_salary().
+#Add ₹2,000 to basic salary.
+
+#Requirements:
+
+#1. Create objects for all three employees.
+#2. Store them in a list.
+#3. Use a loop to call calculate_salary() for every employee.
+
 class Employee:
     def __init__(self, name, basic_salary):
         self.name = name
