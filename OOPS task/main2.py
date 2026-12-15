@@ -28,9 +28,9 @@
 #3. Use a loop to call calculate_salary() for every employee.
 
 class Employee:
-    def __init__(self, name, basic_salary):
+    def __init__(self, name, salary):
         self.name = name
-        self.basic_salary = basic_salary
+        self.basic_salary = salary
 
     def calculate_salary(self):
         return self.basic_salary
@@ -38,19 +38,26 @@ class Employee:
 
 class Developer(Employee):
     def calculate_salary(self):
-        return self.basic_salary + self.basic_salary * 0.20
+        bonus = self.basic_salary * 20 / 100
+        return self.basic_salary + bonus
 
 
 class Manager(Employee):
     def calculate_salary(self):
-        return self.basic_salary + self.basic_salary * 0.30
+        bonus = self.basic_salary * 30 / 100
+        return self.basic_salary + bonus
 
 
 class Intern(Employee):
     def calculate_salary(self):
         return self.basic_salary + 2000
 
-employees = [Developer("Arun", 50000),Manager("Priya", 70000),Intern("Karthik", 10000)]
 
-for emp in employees:
-    print(f"{emp.name} ({type(emp).__name__}): ₹{emp.calculate_salary():.2f}")
+e1=Developer("Kavin", 30000)
+e2=Manager("Arun", 40000)
+e3=Intern("Rahul", 10000)
+
+employees=[e1, e2, e3]
+
+for i in employees:
+    print(i.name, i.calculate_salary())
