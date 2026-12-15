@@ -23,8 +23,8 @@
 
 class Vehicle:
     def __init__(self, vehicle_number, rent_per_day):
-        self.__vehicle_number = vehicle_number
-        self.rent_per_day = rent_per_day
+        self.__vehicle_number=vehicle_number
+        self.rent_per_day=rent_per_day
 
     def get_vehicle_number(self):
         return self.__vehicle_number
@@ -55,7 +55,7 @@ class ElectricCar(Car):
         print(f"Battery Capacity: {self.battery_capacity} kWh")
 
 car = ElectricCar("TN36AB1234", 2500, 5, 40)
-days = 3
+days=3
 car.display_details()
 print("Rental Days:", days)
 print(f"Total Rental Cost: ₹{car.calculate_rent(days)}")
