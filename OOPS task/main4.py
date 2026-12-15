@@ -52,7 +52,7 @@ class ElectricCar(Car):
 
     def display_details(self):
         super().display_details()
-        print(f"Battery Capacity: {self.battery_capacity} kWh")
+        print(f"Battery Capacity: {self.battery_capacity}")
 
 car = ElectricCar("TN36AB1234", 2500, 5, 40)
 days=3
