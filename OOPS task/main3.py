@@ -38,18 +38,18 @@ class Payment(ABC):
 class UPI(Payment):
     def process_payment(self, amount):
         final_amount = amount + amount * 0.02
-        print(f"UPI - Final Amount: ₹{final_amount:.2f}")
+        print(f"UPI total: ₹{final_amount:.2f}")
 
 
 class CreditCard(Payment):
     def process_payment(self, amount):
         final_amount = amount + amount * 0.05
-        print(f"Credit Card - Final Amount: ₹{final_amount:.2f}")
+        print(f"Credit Card total: ₹{final_amount:.2f}")
 
 
 class NetBanking(Payment):
     def process_payment(self, amount):
-        print(f"Net Banking - Final Amount: ₹{amount:.2f}")
+        print(f"Net Banking total: ₹{amount:.2f}")
 
 
 payments = [UPI(), CreditCard(), NetBanking()]
