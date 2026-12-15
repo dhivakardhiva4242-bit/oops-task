@@ -33,7 +33,7 @@ class Vehicle:
         return self.rent_per_day * days
 
     def display_details(self):
-        print("Vehicle Number:", self.get_vehicle_number())
+        print("vehicle Number:", self.get_vehicle_number())
         print(f"Rent Per Day: ₹{self.rent_per_day}")
 
 class Car(Vehicle):
