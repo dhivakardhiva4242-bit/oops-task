@@ -39,5 +39,4 @@ book.borrow_book()
 book.borrow_book()
 book.borrow_book()     
 book.return_book()
-book.__available_copies=100
 print("Available copies:", book.get_available_copies())
