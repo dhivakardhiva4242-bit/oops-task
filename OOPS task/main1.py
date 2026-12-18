@@ -23,7 +23,7 @@ class Library:
     def borrow_book(self):
         if self.__available_copies > 0:
             self.__available_copies -= 1
-            print(f"You purchased {self.__book_name}' by {self.__author}")
+            print(f"You purchased {self.__book_name} by {self.__author}")
         else:
             print(f"No copies of {self.__book_name}")
 
